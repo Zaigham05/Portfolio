@@ -2,6 +2,8 @@ window.SITE = {
   "site": {
     "name": "Hafiz Muhammad Zaigham Latif",
     "role": "Industrial Engineering & Data Analytics Professional",
+    "headline": "Turning shop-floor data into validated rates, accurate costing and clear Power BI reporting.",
+    "availability": "Lahore, PK · Open to IE & analytics roles",
     "summary": "Industrial engineering and data analytics professional with 7+ years in apparel manufacturing. Now leading a rate validation team, after building Power BI dashboards and cost analysis for senior management.",
     "location": "Lahore, Pakistan",
     "email": "hafizzaigham9@gmail.com",
@@ -11,7 +13,7 @@ window.SITE = {
     "cv": "assets/resources/Hafiz_Muhammad_Zaigham_Latif_CV.pdf",
     "photo": "assets/profile.jpg",
     "languages": "Urdu, English, Punjabi",
-    "updated": "October 2026",
+    "updated": "December 2026",
     "openTo": "Open to roles in industrial engineering, costing and manufacturing analytics."
   },
   "stats": [
@@ -60,6 +62,7 @@ window.SITE = {
   "workIntro": "Two dashboards and a line redesign, plus the costing, rate and wage work behind the numbers: what the problem was and what changed.",
   "featured": [
     {
+      "tag": "Power BI dashboard",
       "title": "Hanger Line performance dashboard",
       "problem": "Line performance reports were compiled by hand, so managers saw results late.",
       "action": "Built a web dashboard on ERP and INA Hanger Line data showing real-time performance by line.",
@@ -74,6 +77,7 @@ window.SITE = {
       "linkUrl": "assets/INA-PPT-CFL.pdf"
     },
     {
+      "tag": "Cost analysis",
       "title": "GMD cost analysis and cost per piece (CPP) dashboard",
       "problem": "Cost data was scattered across different sources, so management could not make decisions quickly.",
       "action": "Summarized four financial years (FY 2022-23 to 2025-26) of strength, productivity, deficit, overtime, air freight and cost per piece data on a single page, and prepared two management presentations (PPTs).",
@@ -89,6 +93,7 @@ window.SITE = {
       "linkUrl": ""
     },
     {
+      "tag": "Line redesign",
       "title": "Hanger Split Project: new Hanger Line structures",
       "problem": "Automated hanger lines were installed but not fully used. Most garment articles need fewer operations than the stations installed on a line, so many stations sat idle.",
       "action": "Proposed a plan to split lines and extract the unused stations, then split 19 lines and built 4 new automated lines from those stations, using the same resources.",
@@ -104,12 +109,13 @@ window.SITE = {
       "linkUrl": ""
     },
     {
+      "tag": "Process & wages",
       "title": "Wages voucher flow: from paper to paperless",
       "problem": "Wages vouchers moved on paper through many approvals before the Rate Team entered them in the system, and rates were typed by hand, so wrong rates were likely.",
-      "action": "Designed a paperless flow: the Sewing IE enters the voucher in the system, the Rate Team approves or rejects it up front, and only a summary needs signatures. Standardized names, rates and remarks across 4,200+ operations so the system fills the rate when an operation is selected.",
+      "action": "Designed a paperless flow: the Production Manager / DGM enters the voucher in the system, the Sewing IE AM approves or rejects it, QA and PPC check it, the Rate Team finalizes and prints it, and only a summary needs manual signatures. Standardized names, rates and remarks across 4,200+ operations so the system fills the rate when an operation is selected.",
       "results": [
         "40% fewer discrepancies versus total volume",
-        "Rate Team checks vouchers up front"
+        "Manual signatures limited to a summary"
       ],
       "tools": "Excel, work study",
       "image": "assets/voucher_flow.jpg",
@@ -120,6 +126,7 @@ window.SITE = {
   ],
   "projects": [
     {
+      "tag": "Costing",
       "title": "Cut-to-pack costing for buyers",
       "problem": "Buyer pricing needed accurate tentative costs and clear visibility of actual cost per piece.",
       "action": "Prepared actual vs. tentative costing for buyer submissions.",
@@ -129,6 +136,7 @@ window.SITE = {
       "tools": "Excel, SAM costing"
     },
     {
+      "tag": "Rate validation",
       "title": "Rate Team: monthly rate validation",
       "problem": "Every month 800 to 1,200 unique operations ran across a workforce of 1,200+, and each rate had to be checked to confirm the correct rate was applied.",
       "action": "Lead a team of 3 (past year to present) that validates these rates every month.",
@@ -139,6 +147,7 @@ window.SITE = {
       "tools": "Rate lists, SAM sheets"
     },
     {
+      "tag": "Overtime control",
       "title": "Overtime monitoring and control",
       "problem": "Overtime in a division of 3,500+ employees needed approval and control, and some staff were working above policy limits.",
       "action": "Monitor overtime division-wide since 2023: review the reasons, obtain Director approval, hand over to HR and follow up until it is posted in the system, and work with the seniors of anyone above policy to stop it.",
@@ -149,6 +158,7 @@ window.SITE = {
       "tools": "Overtime reports, HR handover"
     },
     {
+      "tag": "Wage structure",
       "title": "Punctuality allowance and skill-based rates",
       "problem": "Piece-rate operators came to the factory whenever they had work, and arriving late or at their own will was normal.",
       "action": "Introduced pay rates by operator skill level and allowances for punctuality.",
@@ -159,6 +169,7 @@ window.SITE = {
       "tools": ""
     },
     {
+      "tag": "Production reporting",
       "title": "Setting up production reporting at Firhaj Footwear",
       "problem": "No predefined reporting formats existed, and this type of production reporting was not being done.",
       "action": "Created production report formats from scratch, then analyzed the reports to find gaps and applied corrective actions alongside Operational Bulletins.",
@@ -308,6 +319,12 @@ window.SITE = {
       "title": "Introduction to Cybersecurity",
       "detail": "Cisco",
       "url": "https://www.credly.com/badges/bd6bb90f-e7e8-4546-b146-d0198301b945/public_url",
+      "more": false
+    },
+    {
+      "title": "Strategic Planning in the AI Age",
+      "detail": "HP LIFE (HP Foundation), November 2026",
+      "url": "https://www.life-global.org/certificate/00eb3d9c-1985-404b-af3e-ce2ea9dcddbd",
       "more": false
     },
     {
